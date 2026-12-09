@@ -131,3 +131,5 @@ The protocol of the controller and the shape of its answers come from
 [pytouchline_extended](https://github.com/brondum/pytouchline) (brondum,
 after pytouchline by abondoe, MIT), the library of the Home Assistant
 `touchline` integration. See `THIRD_PARTY_NOTICES.md`.
+
+Roth and its logo are trademarks of Roth Werke GmbH and Roth Industries GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roth Werke GmbH or Roth Industries GmbH & Co. KG.

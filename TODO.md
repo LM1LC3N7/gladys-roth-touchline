@@ -199,3 +199,4 @@ up to date at the end of every milestone.
   Node, no dependency).
 - **Template demo files removed** (devices, scenes, widgets, weather and
   their tests).
+- Logo (2026-12-09): official, header of roth-werke.de (roth-werke-logo.svg); imprint (roth-werke.de/impressum) only says the marks, logos included, belong to Roth Werke GmbH / Roth Industries GmbH & Co. KG, no ban on nominative use; owners read there.

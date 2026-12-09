@@ -81,3 +81,5 @@ Protocol ported from
 [pytouchline_extended](https://github.com/brondum/pytouchline) 1.1.2 (MIT):
 see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Licence of this
 integration: Apache-2.0.
+
+Roth and its logo are trademarks of Roth Werke GmbH and Roth Industries GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Roth Werke GmbH or Roth Industries GmbH & Co. KG.

@@ -136,3 +136,5 @@ Le protocole du régulateur et la forme de ses réponses viennent de
 [pytouchline_extended](https://github.com/brondum/pytouchline) (brondum,
 d'après pytouchline d'abondoe, MIT), la bibliothèque de l'intégration Home
 Assistant `touchline`. Voir `THIRD_PARTY_NOTICES.md`.
+
+Roth et son logo sont des marques de Roth Werke GmbH et de Roth Industries GmbH & Co. KG. Cette intégration est non officielle, sans lien avec Roth Werke GmbH ni Roth Industries GmbH & Co. KG, et non approuvée par elles.
